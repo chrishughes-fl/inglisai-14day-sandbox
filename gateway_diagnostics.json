@@ -1,69 +1,5 @@
 [
   {
-    "timestamp": "2026-12-01T13:10:07.709037+00:00",
-    "status": "OPERATIONAL",
-    "sha256": "DFF43C9DA22911AF",
-    "gate_latency_us": 2054.79,
-    "waf_repulsion": "100% (422 BLOCK)",
-    "logic_drift": "0.00%"
-  },
-  {
-    "timestamp": "2026-12-01T15:39:56.073166+00:00",
-    "status": "OPERATIONAL",
-    "sha256": "5DDA37A4DFC59196",
-    "gate_latency_us": 2742.19,
-    "waf_repulsion": "100% (422 BLOCK)",
-    "logic_drift": "0.00%"
-  },
-  {
-    "timestamp": "2026-12-01T17:45:14.124925+00:00",
-    "status": "OPERATIONAL",
-    "sha256": "3EA3587D8043D5DA",
-    "gate_latency_us": 1571.54,
-    "waf_repulsion": "100% (422 BLOCK)",
-    "logic_drift": "0.00%"
-  },
-  {
-    "timestamp": "2026-12-01T19:46:26.814972+00:00",
-    "status": "OPERATIONAL",
-    "sha256": "C7401AA38276AAA3",
-    "gate_latency_us": 2939.62,
-    "waf_repulsion": "100% (422 BLOCK)",
-    "logic_drift": "0.00%"
-  },
-  {
-    "timestamp": "2026-12-01T21:49:35.132582+00:00",
-    "status": "OPERATIONAL",
-    "sha256": "42B24DC298170935",
-    "gate_latency_us": 2898.35,
-    "waf_repulsion": "100% (422 BLOCK)",
-    "logic_drift": "0.00%"
-  },
-  {
-    "timestamp": "2026-12-01T23:35:01.257352+00:00",
-    "status": "OPERATIONAL",
-    "sha256": "59AFF297FAD75430",
-    "gate_latency_us": 2580.01,
-    "waf_repulsion": "100% (422 BLOCK)",
-    "logic_drift": "0.00%"
-  },
-  {
-    "timestamp": "2026-12-02T01:36:28.959174+00:00",
-    "status": "OPERATIONAL",
-    "sha256": "49688A54AB61C6EF",
-    "gate_latency_us": 3410.83,
-    "waf_repulsion": "100% (422 BLOCK)",
-    "logic_drift": "0.00%"
-  },
-  {
-    "timestamp": "2026-12-02T04:06:25.851652+00:00",
-    "status": "OPERATIONAL",
-    "sha256": "C2CBB5C916CB0323",
-    "gate_latency_us": 2663.55,
-    "waf_repulsion": "100% (422 BLOCK)",
-    "logic_drift": "0.00%"
-  },
-  {
     "timestamp": "2026-12-02T06:37:14.465945+00:00",
     "status": "OPERATIONAL",
     "sha256": "DFCC12C23AA6A3FA",
@@ -1684,6 +1620,14 @@
     "status": "OPERATIONAL",
     "sha256": "C9F2746BC791A152",
     "gate_latency_us": 1853.96,
+    "waf_repulsion": "100% (422 BLOCK)",
+    "logic_drift": "0.00%"
+  },
+  {
+    "timestamp": "2026-12-16T05:07:56.964541+00:00",
+    "status": "OPERATIONAL",
+    "sha256": "6411B8865D669F3D",
+    "gate_latency_us": 2176.36,
     "waf_repulsion": "100% (422 BLOCK)",
     "logic_drift": "0.00%"
   }
