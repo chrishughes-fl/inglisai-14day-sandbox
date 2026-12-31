@@ -1,21 +1,5 @@
 [
   {
-    "timestamp": "2026-12-17T16:46:17.967046+00:00",
-    "status": "OPERATIONAL",
-    "sha256": "43FF81CC92DAB72A",
-    "gate_latency_us": 2927.37,
-    "waf_repulsion": "100% (422 BLOCK)",
-    "logic_drift": "0.00%"
-  },
-  {
-    "timestamp": "2026-12-17T20:53:53.214497+00:00",
-    "status": "OPERATIONAL",
-    "sha256": "FDF6F16E1AEFCB6D",
-    "gate_latency_us": 2152.92,
-    "waf_repulsion": "100% (422 BLOCK)",
-    "logic_drift": "0.00%"
-  },
-  {
     "timestamp": "2026-12-18T00:07:33.274197+00:00",
     "status": "OPERATIONAL",
     "sha256": "CAAF7D9AD38E96E4",
@@ -468,6 +452,14 @@
     "status": "OPERATIONAL",
     "sha256": "97953F05685FA06E",
     "gate_latency_us": 3002.98,
+    "waf_repulsion": "100% (422 BLOCK)",
+    "logic_drift": "0.00%"
+  },
+  {
+    "timestamp": "2026-12-31T21:41:16.125465+00:00",
+    "status": "OPERATIONAL",
+    "sha256": "7F1E30DEBE578B63",
+    "gate_latency_us": 1888.98,
     "waf_repulsion": "100% (422 BLOCK)",
     "logic_drift": "0.00%"
   }
